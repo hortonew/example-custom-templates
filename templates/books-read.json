@@ -1,0 +1,118 @@
+{
+    "export_version": "1.0",
+    "exported_at": "2026-02-07T00:00:00Z",
+    "template": {
+        "name": "Books Read",
+        "description": "Track your reading with ratings, page counts, and notes. Create an item per book and log when you finish.",
+        "icon": "📚",
+        "color": "#3b82f6",
+        "schema_definition": {
+            "version": "1.0",
+            "fields": [
+                {
+                    "id": "rating",
+                    "name": "Rating",
+                    "type": "scale",
+                    "required": true,
+                    "min": 1,
+                    "max": 5
+                },
+                {
+                    "id": "pages",
+                    "name": "Pages",
+                    "type": "number",
+                    "required": false,
+                    "min": 1,
+                    "max": 10000,
+                    "step": 1,
+                    "unit": "pages",
+                    "placeholder": "320"
+                },
+                {
+                    "id": "genre",
+                    "name": "Genre",
+                    "type": "choice",
+                    "required": false,
+                    "options": [
+                        "Fiction",
+                        "Non-Fiction",
+                        "Sci-Fi",
+                        "Fantasy",
+                        "Mystery",
+                        "Biography",
+                        "Self-Help",
+                        "History",
+                        "Science",
+                        "Business",
+                        "Other"
+                    ]
+                },
+                {
+                    "id": "format",
+                    "name": "Format",
+                    "type": "choice",
+                    "required": false,
+                    "options": [
+                        "Physical",
+                        "Kindle",
+                        "Audiobook",
+                        "PDF"
+                    ]
+                },
+                {
+                    "id": "review",
+                    "name": "Review",
+                    "type": "text",
+                    "required": false,
+                    "max_length": 1000,
+                    "placeholder": "What did you think?"
+                }
+            ],
+            "display": {
+                "primary_field": "rating",
+                "secondary_field": "pages",
+                "list_format": "{name}: ★{rating} ({pages} pages)"
+            },
+            "goals": {
+                "allow_goals": true,
+                "default_period": "monthly",
+                "trackable_fields": [
+                    "pages"
+                ]
+            }
+        },
+        "marketplace_metadata": null
+    },
+    "sample_items": [
+        {
+            "name": "The Pragmatic Programmer",
+            "icon": "💻",
+            "default_values": {
+                "genre": "Non-Fiction",
+                "format": "Physical",
+                "pages": 352
+            },
+            "sort_order": 0
+        },
+        {
+            "name": "Dune",
+            "icon": "🏜️",
+            "default_values": {
+                "genre": "Sci-Fi",
+                "format": "Physical",
+                "pages": 688
+            },
+            "sort_order": 1
+        },
+        {
+            "name": "Atomic Habits",
+            "icon": "⚛️",
+            "default_values": {
+                "genre": "Self-Help",
+                "format": "Kindle",
+                "pages": 320
+            },
+            "sort_order": 2
+        }
+    ]
+}

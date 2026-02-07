@@ -1,0 +1,72 @@
+[
+    {
+        "name": "Gym Workouts",
+        "description": "Track weight lifting exercises with weight, reps, and sets",
+        "icon": "🏋️",
+        "color": "#22c55e",
+        "category": "fitness",
+        "author": "hortonew",
+        "file": "templates/gym-workouts.json",
+        "download_url": ""
+    },
+    {
+        "name": "Books Read",
+        "description": "Log books with rating, page count, and reading progress",
+        "icon": "📚",
+        "color": "#3b82f6",
+        "category": "learning",
+        "author": "hortonew",
+        "file": "templates/books-read.json",
+        "download_url": ""
+    },
+    {
+        "name": "Car Maintenance",
+        "description": "Track routine and non-routine vehicle maintenance by car and mileage",
+        "icon": "🚗",
+        "color": "#ef4444",
+        "category": "maintenance",
+        "author": "hortonew",
+        "file": "templates/car-maintenance.json",
+        "download_url": ""
+    },
+    {
+        "name": "Pet Care",
+        "description": "Track pet care tasks including feeding, grooming, vet visits, and medications",
+        "icon": "🐾",
+        "color": "#f59e0b",
+        "category": "maintenance",
+        "author": "hortonew",
+        "file": "templates/pet-care.json",
+        "download_url": ""
+    },
+    {
+        "name": "Lawn Care",
+        "description": "Track lawn and garden maintenance including mowing, fertilizing, and seasonal tasks",
+        "icon": "🌿",
+        "color": "#16a34a",
+        "category": "maintenance",
+        "author": "hortonew",
+        "file": "templates/lawn-care.json",
+        "download_url": ""
+    },
+    {
+        "name": "Sleep Tracking",
+        "description": "Log sleep duration, quality, and habits to improve sleep patterns",
+        "icon": "😴",
+        "color": "#6366f1",
+        "category": "health",
+        "author": "hortonew",
+        "file": "templates/sleep-tracking.json",
+        "download_url": ""
+    },
+    {
+        "name": "Video Games",
+        "description": "Track games played with playtime, ratings, platform, and completion status",
+        "icon": "🎮",
+        "color": "#8b5cf6",
+        "category": "hobbies",
+        "author": "hortonew",
+        "file": "templates/video-games.json",
+        "download_url": ""
+    }
+]

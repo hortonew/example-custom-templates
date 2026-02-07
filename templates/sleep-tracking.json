@@ -1,0 +1,117 @@
+{
+    "export_version": "1.0",
+    "exported_at": "2026-02-07T00:00:00Z",
+    "template": {
+        "name": "Sleep Tracking",
+        "description": "Log sleep duration, quality, and habits to understand and improve your sleep patterns over time.",
+        "icon": "😴",
+        "color": "#6366f1",
+        "schema_definition": {
+            "version": "1.0",
+            "fields": [
+                {
+                    "id": "hours",
+                    "name": "Hours Slept",
+                    "type": "number",
+                    "required": true,
+                    "unit": "hrs",
+                    "min": 0,
+                    "max": 24,
+                    "step": 0.25,
+                    "placeholder": "7.5"
+                },
+                {
+                    "id": "quality",
+                    "name": "Quality",
+                    "type": "scale",
+                    "required": true,
+                    "min": 1,
+                    "max": 5,
+                    "step": 1
+                },
+                {
+                    "id": "bedtime",
+                    "name": "Bedtime",
+                    "type": "text",
+                    "required": false,
+                    "placeholder": "10:30 PM"
+                },
+                {
+                    "id": "wake_time",
+                    "name": "Wake Time",
+                    "type": "text",
+                    "required": false,
+                    "placeholder": "6:00 AM"
+                },
+                {
+                    "id": "notes",
+                    "name": "Notes",
+                    "type": "text",
+                    "required": false,
+                    "max_length": 500,
+                    "placeholder": "Dreams, disruptions, how you feel, etc."
+                }
+            ],
+            "display": {
+                "primary_field": "hours",
+                "secondary_field": "quality",
+                "list_format": "{name}: {hours}hrs (quality: {quality}/5)"
+            },
+            "goals": {
+                "allow_goals": true,
+                "default_period": "weekly",
+                "trackable_fields": [
+                    "hours",
+                    "quality"
+                ]
+            }
+        },
+        "marketplace_metadata": null
+    },
+    "sample_items": [
+        {
+            "name": "Night Sleep",
+            "icon": "🌙",
+            "default_values": {},
+            "sort_order": 0
+        },
+        {
+            "name": "Nap",
+            "icon": "💤",
+            "default_values": {},
+            "sort_order": 1
+        },
+        {
+            "name": "Caffeine Cutoff",
+            "icon": "☕",
+            "default_values": {
+                "hours": 0
+            },
+            "sort_order": 2
+        },
+        {
+            "name": "Screen-Free Before Bed",
+            "icon": "📵",
+            "default_values": {
+                "hours": 0
+            },
+            "sort_order": 3
+        },
+        {
+            "name": "Melatonin / Sleep Aid",
+            "icon": "💊",
+            "default_values": {
+                "hours": 0
+            },
+            "sort_order": 4
+        },
+        {
+            "name": "Exercise (Same Day)",
+            "icon": "🏃",
+            "default_values": {
+                "hours": 0
+            },
+            "sort_order": 5
+        }
+    ]
+}

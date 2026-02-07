@@ -1,0 +1,153 @@
+{
+    "export_version": "1.0",
+    "exported_at": "2026-02-07T00:00:00Z",
+    "template": {
+        "name": "Pet Care",
+        "description": "Track pet care tasks including feeding, grooming, vet visits, medications, and exercise for each of your pets.",
+        "icon": "🐾",
+        "color": "#f59e0b",
+        "schema_definition": {
+            "version": "1.0",
+            "fields": [
+                {
+                    "id": "pet",
+                    "name": "Pet",
+                    "type": "text",
+                    "required": true,
+                    "placeholder": "Luna (Dog)"
+                },
+                {
+                    "id": "type",
+                    "name": "Type",
+                    "type": "choice",
+                    "required": true,
+                    "options": [
+                        "routine",
+                        "vet visit",
+                        "medication",
+                        "grooming",
+                        "emergency"
+                    ]
+                },
+                {
+                    "id": "cost",
+                    "name": "Cost",
+                    "type": "number",
+                    "required": false,
+                    "unit": "$",
+                    "min": 0,
+                    "max": 10000,
+                    "step": 0.01,
+                    "placeholder": "50.00"
+                },
+                {
+                    "id": "weight",
+                    "name": "Pet Weight",
+                    "type": "number",
+                    "required": false,
+                    "unit": "lbs",
+                    "min": 0,
+                    "max": 500,
+                    "step": 0.1,
+                    "placeholder": "45.0"
+                },
+                {
+                    "id": "notes",
+                    "name": "Notes",
+                    "type": "text",
+                    "required": false,
+                    "max_length": 500,
+                    "placeholder": "Behavior, symptoms, product used, etc."
+                }
+            ],
+            "display": {
+                "primary_field": "pet",
+                "secondary_field": "type",
+                "list_format": "{name} — {pet} ({type})"
+            },
+            "goals": {
+                "allow_goals": true,
+                "default_period": "weekly",
+                "trackable_fields": [
+                    "cost",
+                    "weight"
+                ]
+            }
+        },
+        "marketplace_metadata": null
+    },
+    "sample_items": [
+        {
+            "name": "Feeding",
+            "icon": "🍖",
+            "default_values": {
+                "type": "routine"
+            },
+            "sort_order": 0
+        },
+        {
+            "name": "Walk / Exercise",
+            "icon": "🦮",
+            "default_values": {
+                "type": "routine"
+            },
+            "sort_order": 1
+        },
+        {
+            "name": "Bath / Grooming",
+            "icon": "🛁",
+            "default_values": {
+                "type": "grooming"
+            },
+            "sort_order": 2
+        },
+        {
+            "name": "Vet Checkup",
+            "icon": "🩺",
+            "default_values": {
+                "type": "vet visit"
+            },
+            "sort_order": 3
+        },
+        {
+            "name": "Vaccination",
+            "icon": "💉",
+            "default_values": {
+                "type": "vet visit"
+            },
+            "sort_order": 4
+        },
+        {
+            "name": "Flea / Tick Treatment",
+            "icon": "🐛",
+            "default_values": {
+                "type": "medication"
+            },
+            "sort_order": 5
+        },
+        {
+            "name": "Heartworm Medication",
+            "icon": "💊",
+            "default_values": {
+                "type": "medication"
+            },
+            "sort_order": 6
+        },
+        {
+            "name": "Nail Trim",
+            "icon": "✂️",
+            "default_values": {
+                "type": "grooming"
+            },
+            "sort_order": 7
+        },
+        {
+            "name": "Teeth Cleaning",
+            "icon": "🦷",
+            "default_values": {
+                "type": "grooming"
+            },
+            "sort_order": 8
+        }
+    ]
+}

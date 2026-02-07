@@ -1,0 +1,120 @@
+{
+    "export_version": "1.0",
+    "exported_at": "2026-02-07T00:00:00Z",
+    "template": {
+        "name": "Gym Workouts",
+        "description": "Track weight lifting exercises with weight, reps, and sets. Log each exercise to monitor progress over time.",
+        "icon": "🏋️",
+        "color": "#22c55e",
+        "schema_definition": {
+            "version": "1.0",
+            "fields": [
+                {
+                    "id": "weight",
+                    "name": "Weight",
+                    "type": "number",
+                    "required": true,
+                    "unit": "lbs",
+                    "min": 0,
+                    "max": 1500,
+                    "step": 2.5,
+                    "placeholder": "135"
+                },
+                {
+                    "id": "reps",
+                    "name": "Reps",
+                    "type": "number",
+                    "required": true,
+                    "min": 1,
+                    "max": 100,
+                    "step": 1,
+                    "placeholder": "8"
+                },
+                {
+                    "id": "sets",
+                    "name": "Sets",
+                    "type": "number",
+                    "required": false,
+                    "min": 1,
+                    "max": 20,
+                    "step": 1,
+                    "default_value": 3
+                },
+                {
+                    "id": "notes",
+                    "name": "Notes",
+                    "type": "text",
+                    "required": false,
+                    "max_length": 500,
+                    "placeholder": "How did it feel?"
+                }
+            ],
+            "display": {
+                "primary_field": "weight",
+                "secondary_field": "reps",
+                "list_format": "{name}: {weight}lbs × {reps} reps"
+            },
+            "goals": {
+                "allow_goals": true,
+                "default_period": "weekly",
+                "trackable_fields": [
+                    "weight",
+                    "reps",
+                    "sets"
+                ]
+            }
+        },
+        "marketplace_metadata": null
+    },
+    "sample_items": [
+        {
+            "name": "Bench Press",
+            "icon": "🏋️",
+            "default_values": {
+                "sets": 3
+            },
+            "sort_order": 0
+        },
+        {
+            "name": "Squat",
+            "icon": "🦵",
+            "default_values": {
+                "sets": 3
+            },
+            "sort_order": 1
+        },
+        {
+            "name": "Deadlift",
+            "icon": "💪",
+            "default_values": {
+                "sets": 3
+            },
+            "sort_order": 2
+        },
+        {
+            "name": "Overhead Press",
+            "icon": "🙆",
+            "default_values": {
+                "sets": 3
+            },
+            "sort_order": 3
+        },
+        {
+            "name": "Barbell Row",
+            "icon": "🚣",
+            "default_values": {
+                "sets": 3
+            },
+            "sort_order": 4
+        },
+        {
+            "name": "Pull-ups",
+            "icon": "🧗",
+            "default_values": {
+                "weight": 0,
+                "sets": 3
+            },
+            "sort_order": 5
+        }
+    ]
+}

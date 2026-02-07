@@ -1,0 +1,168 @@
+{
+    "export_version": "1.0",
+    "exported_at": "2026-02-07T00:00:00Z",
+    "template": {
+        "name": "Car Maintenance",
+        "description": "Track routine and non-routine vehicle maintenance by car and mileage. Monitor oil changes, tire rotations, repairs, and more.",
+        "icon": "🚗",
+        "color": "#ef4444",
+        "schema_definition": {
+            "version": "1.0",
+            "fields": [
+                {
+                    "id": "vehicle",
+                    "name": "Vehicle",
+                    "type": "text",
+                    "required": true,
+                    "placeholder": "2024 Honda Civic"
+                },
+                {
+                    "id": "mileage",
+                    "name": "Mileage",
+                    "type": "number",
+                    "required": true,
+                    "unit": "mi",
+                    "min": 0,
+                    "max": 999999,
+                    "step": 1,
+                    "placeholder": "45000"
+                },
+                {
+                    "id": "type",
+                    "name": "Type",
+                    "type": "choice",
+                    "required": true,
+                    "options": [
+                        "routine",
+                        "non-routine",
+                        "repair",
+                        "inspection",
+                        "recall"
+                    ]
+                },
+                {
+                    "id": "cost",
+                    "name": "Cost",
+                    "type": "number",
+                    "required": false,
+                    "unit": "$",
+                    "min": 0,
+                    "max": 50000,
+                    "step": 0.01,
+                    "placeholder": "75.00"
+                },
+                {
+                    "id": "shop",
+                    "name": "Shop / Location",
+                    "type": "text",
+                    "required": false,
+                    "placeholder": "Dealer, DIY, etc."
+                },
+                {
+                    "id": "notes",
+                    "name": "Notes",
+                    "type": "text",
+                    "required": false,
+                    "max_length": 500,
+                    "placeholder": "Parts used, warranty info, etc."
+                }
+            ],
+            "display": {
+                "primary_field": "vehicle",
+                "secondary_field": "mileage",
+                "list_format": "{name} — {vehicle} @ {mileage}mi"
+            },
+            "goals": {
+                "allow_goals": true,
+                "default_period": "monthly",
+                "trackable_fields": [
+                    "mileage",
+                    "cost"
+                ]
+            }
+        },
+        "marketplace_metadata": null
+    },
+    "sample_items": [
+        {
+            "name": "Oil Change",
+            "icon": "🛢️",
+            "default_values": {
+                "type": "routine"
+            },
+            "sort_order": 0
+        },
+        {
+            "name": "Tire Rotation",
+            "icon": "🔄",
+            "default_values": {
+                "type": "routine"
+            },
+            "sort_order": 1
+        },
+        {
+            "name": "Brake Inspection",
+            "icon": "🛑",
+            "default_values": {
+                "type": "routine"
+            },
+            "sort_order": 2
+        },
+        {
+            "name": "Air Filter Replacement",
+            "icon": "💨",
+            "default_values": {
+                "type": "routine"
+            },
+            "sort_order": 3
+        },
+        {
+            "name": "Transmission Fluid",
+            "icon": "⚙️",
+            "default_values": {
+                "type": "routine"
+            },
+            "sort_order": 4
+        },
+        {
+            "name": "Battery Replacement",
+            "icon": "🔋",
+            "default_values": {
+                "type": "non-routine"
+            },
+            "sort_order": 5
+        },
+        {
+            "name": "Windshield Wiper Replacement",
+            "icon": "🌧️",
+            "default_values": {
+                "type": "routine"
+            },
+            "sort_order": 6
+        },
+        {
+            "name": "Engine Repair",
+            "icon": "🔧",
+            "default_values": {
+                "type": "repair"
+            },
+            "sort_order": 7
+        },
+        {
+            "name": "State Inspection",
+            "icon": "📋",
+            "default_values": {
+                "type": "inspection"
+            },
+            "sort_order": 8
+        },
+        {
+            "name": "Car Wash",
+            "icon": "🧽",
+            "default_values": {
+                "type": "routine"
+            },
+            "sort_order": 9
+        }
+    ]
+}

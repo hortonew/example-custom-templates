@@ -1,0 +1,135 @@
+{
+    "export_version": "1.0",
+    "exported_at": "2026-02-07T00:00:00Z",
+    "template": {
+        "name": "Lawn Care",
+        "description": "Track lawn and garden maintenance including mowing, fertilizing, watering, weed control, and seasonal tasks.",
+        "icon": "🌿",
+        "color": "#16a34a",
+        "schema_definition": {
+            "version": "1.0",
+            "fields": [
+                {
+                    "id": "zone",
+                    "name": "Zone / Area",
+                    "type": "text",
+                    "required": false,
+                    "placeholder": "Front yard, Back yard, Side bed"
+                },
+                {
+                    "id": "duration",
+                    "name": "Duration",
+                    "type": "number",
+                    "required": false,
+                    "unit": "min",
+                    "min": 0,
+                    "max": 480,
+                    "step": 5,
+                    "placeholder": "30"
+                },
+                {
+                    "id": "product",
+                    "name": "Product Used",
+                    "type": "text",
+                    "required": false,
+                    "placeholder": "Scotts Turf Builder, etc."
+                },
+                {
+                    "id": "cost",
+                    "name": "Cost",
+                    "type": "number",
+                    "required": false,
+                    "unit": "$",
+                    "min": 0,
+                    "max": 5000,
+                    "step": 0.01,
+                    "placeholder": "25.00"
+                },
+                {
+                    "id": "notes",
+                    "name": "Notes",
+                    "type": "text",
+                    "required": false,
+                    "max_length": 500,
+                    "placeholder": "Weather conditions, observations, etc."
+                }
+            ],
+            "display": {
+                "primary_field": "zone",
+                "secondary_field": "duration",
+                "list_format": "{name} — {zone} ({duration}min)"
+            },
+            "goals": {
+                "allow_goals": true,
+                "default_period": "weekly",
+                "trackable_fields": [
+                    "duration",
+                    "cost"
+                ]
+            }
+        },
+        "marketplace_metadata": null
+    },
+    "sample_items": [
+        {
+            "name": "Mowing",
+            "icon": "🏡",
+            "default_values": {},
+            "sort_order": 0
+        },
+        {
+            "name": "Watering",
+            "icon": "💧",
+            "default_values": {},
+            "sort_order": 1
+        },
+        {
+            "name": "Fertilizing",
+            "icon": "🧪",
+            "default_values": {},
+            "sort_order": 2
+        },
+        {
+            "name": "Weed Control",
+            "icon": "🌾",
+            "default_values": {},
+            "sort_order": 3
+        },
+        {
+            "name": "Edging / Trimming",
+            "icon": "✂️",
+            "default_values": {},
+            "sort_order": 4
+        },
+        {
+            "name": "Leaf Cleanup",
+            "icon": "🍂",
+            "default_values": {},
+            "sort_order": 5
+        },
+        {
+            "name": "Aeration",
+            "icon": "🕳️",
+            "default_values": {},
+            "sort_order": 6
+        },
+        {
+            "name": "Overseeding",
+            "icon": "🌱",
+            "default_values": {},
+            "sort_order": 7
+        },
+        {
+            "name": "Mulching",
+            "icon": "🪵",
+            "default_values": {},
+            "sort_order": 8
+        },
+        {
+            "name": "Pest Treatment",
+            "icon": "🐛",
+            "default_values": {},
+            "sort_order": 9
+        }
+    ]
+}
